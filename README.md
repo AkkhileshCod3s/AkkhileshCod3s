@@ -6,12 +6,7 @@
 
 <img src="dashboard/terminal.svg" width="100%" align="top" alt="Terminal: akhilesh@chitkara whoami. CSE student at Chitkara University, Punjab, India. I turn ideas into clean, fast, thoughtful web experiences. Front-end first, backed by Java OOP and data structures. ls ./work: frontend, java-oop, dsa, react-apps."/>
 
-<p align="center">
-<b>now</b> · cse student @ chitkara university · building front-end projects · practising dsa in java<br/>
-<b>always</b> · learning, shipping, repeat ✦
-</p>
-
-<img src="dashboard/header-toolbox.svg" width="100%" align="top" alt="my toolbox"/><br/>
+<br/>
 <img src="dashboard/stack.svg" width="100%" align="top" alt="Tech stack: HTML, CSS, JavaScript, React, C, Python, Java, MySQL, Git, GitHub, Vercel, Vite, VS Code"/>
 
 <!--
